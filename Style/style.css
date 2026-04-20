@@ -152,24 +152,6 @@ h1, .navbar-brand, .fw-bold {
 }
 
 /* ///////////////////////////////////////////// */
-.partner-logo {
-    max-height: 70px; 
-        width: auto;
-    object-fit: contain; 
-    transition: transform 0.3s ease;
-}
-
-.partner-item .card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.partner-item .card:hover {
-    transform: scale(1.05);
-    box-shadow: 0 10px 20px rgba(255,255,255,0.1) !important;
-}
-@media (min-width: 992px) {
-    .col-lg-2-4 { width: 20%; flex: 0 0 auto; }
-}
 
 /* ///////////////////////////////////////Footer //////// */
 .footer-link {
